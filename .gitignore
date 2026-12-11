@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+*.dmg
+*.app/
+
+# SwiftPM / build artifacts
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcresult
+
+# Release output (publish the DMG as a GitHub Release asset instead)
+dist/
+outputs/
+
+# Local experiments and probes — keep out of the public repo
+work/
